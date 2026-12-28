@@ -1,8 +1,5 @@
 # HANDOFF PROMPT – BliKVM v4 Machine-Alarm Companion (OpenCV + OCR + AI-directed HID)
 
-> Paste everything below into the receiving engineer / AI agent. It is self-contained.
-> Owner: Theerawat Ramchuen (UTL) · Date: 2026-12-28 (Asia/Bangkok)
-
 ---
 
 ## 1. Role & objective
