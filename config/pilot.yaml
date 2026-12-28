@@ -1,0 +1,16 @@
+machine_id: PILOT-001
+blikvm_url: https://192.168.1.100
+ca_bundle: /data/work/extensions/alarmbot/config/device-ca.pem
+poll_seconds: 0.75
+confirm_frames: 3
+snapshot_timeout: 3
+ai_url: https://ai-server.example.local/api/alarm
+ai_timeout: 8
+mode: monitor
+roi: [0.1, 0.1, 0.35, 0.2]
+template: templates/alarm.png
+match_threshold: 0.88
+alarm_mode: DEMO_ALARM
+cooldown_seconds: 30
+log_file: state/events.jsonl
+allowed_actions: []
