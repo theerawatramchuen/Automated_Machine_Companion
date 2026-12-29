@@ -1,4 +1,8 @@
 # Automated Machine Companion (BliKVM v4 pilot guide)
+<img width="695" height="395" alt="image" src="https://github.com/user-attachments/assets/5b2d6173-1243-483f-a73b-13e6148101eb" />
+<img width="579" height="375" alt="image" src="https://github.com/user-attachments/assets/3bd91a66-d949-4abe-a40d-f6881864de7f" />
+
+
 
 ## What is included and what is NOT
 This is a **monitor-only starter pilot**, not production-ready autonomous machine recovery. It captures snapshots, detects one fixed-region alarm template, confirms across frames, posts event and images to an AI endpoint, checks response identity and allowlist, and logs events. It does **not** implement OCR, Teams notification, operator approval UX, takeover, real HID, pre/post-screen assertions, or multi-machine prioritization. All HID is hard-blocked in code, even if `mode: execute`. Do not claim the 2-second / 30-second / 99% targets until measured on the actual hardware.
